@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour appversion="7.1.11" apprev="21010" hassounds="0" start="node6">
+  <panorama id="node6">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="3750" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="3750" levelbias="1.000" overlap="1">
+      <level preload="0" width="3750" predecode="0" height="3750"/>
+      <level preload="0" width="1875" predecode="0" height="1875"/>
+      <level preload="1" width="937" predecode="0" height="937"/>
+      <level preload="1" width="468" predecode="1" height="468"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-0.487505">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node6" tags="5D3|Babinparkpano|Pano" heading="-0.487505" info="" copyright="Copyright by James Lee." comment="" latitude="23.97123701" title="北濱步道南端入口" description="北濱海堤" datetime="2021/12/3 8:07" source="" longitude="121.61394373" author="James Lee                      j62080@ms12.hinet.net"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="-35.9601" url="{node2}" distance="196.766" skinid="ht_node" tilt="0" title="北濱海堤步道" description="" id="Point01" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node2">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="5058" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="5058" levelbias="1.000" overlap="1">
+      <level preload="0" width="5058" predecode="0" height="5058"/>
+      <level preload="0" width="2529" predecode="0" height="2529"/>
+      <level preload="0" width="1264" predecode="0" height="1264"/>
+      <level preload="1" width="632" predecode="0" height="632"/>
+      <level preload="1" width="316" predecode="1" height="316"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="65.5348">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node2" tags="5D3|Babinparkpano|Pano" heading="65.5348" info="" copyright="Copyright by James Lee." comment="" latitude="23.97267812" title="北濱海堤步道" description="北濱海堤" datetime="2021/11/21 15:06" source="" longitude="121.61506757" author="James Lee                      j62080@ms12.hinet.net"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="210.062" url="{node6}" distance="196.766" skinid="ht_node" tilt="0" title="北濱步道南端入口" description="" id="Point01" target="$fwd"/>
+      <hotspot pan="36.7806" url="{node18}" distance="169.101" skinid="ht_node" tilt="0" title="" description="" id="Point02" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node18">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="5060" leveltileurl="tiles/node18/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="5060" levelbias="1.000" overlap="1">
+      <level preload="0" width="5060" predecode="0" height="5060"/>
+      <level preload="0" width="2530" predecode="0" height="2530"/>
+      <level preload="0" width="1265" predecode="0" height="1265"/>
+      <level preload="1" width="632" predecode="0" height="632"/>
+      <level preload="1" width="316" predecode="1" height="316"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-164.079">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node18" tags="Babinparkpano" heading="-164.079" info="" copyright="" comment="" latitude="23.97401136" title="" description="" datetime="" source="" longitude="121.61586821" author=""/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="-12.8335" url="{node2}" distance="169.101" skinid="ht_node" tilt="0" title="北濱海堤步道" description="" id="Point01" target="$fwd"/>
+      <hotspot pan="-194.273" url="{node19}" distance="200.214" skinid="ht_node" tilt="0" title="" description="" id="Point02" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node19">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="5060" leveltileurl="tiles/node19/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="5060" levelbias="1.000" overlap="1">
+      <level preload="0" width="5060" predecode="0" height="5060"/>
+      <level preload="0" width="2530" predecode="0" height="2530"/>
+      <level preload="0" width="1265" predecode="0" height="1265"/>
+      <level preload="1" width="632" predecode="0" height="632"/>
+      <level preload="1" width="316" predecode="1" height="316"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-182.268">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node19" tags="Babinparkpano" heading="-182.268" info="" copyright="" comment="" latitude="23.97556763" title="" description="" datetime="" source="" longitude="121.61685929" author=""/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="-32.4628" url="{node18}" distance="200.214" skinid="ht_node" tilt="0" title="" description="" id="Point01" target="$fwd"/>
+      <hotspot pan="-214.515" url="{node5}" distance="48.0093" skinid="ht_node" tilt="0" title="北濱海堤步道北端出口" description="" id="Point02" target="$fwd"/>
+      <hotspot pan="-360.595" url="{node21}" distance="54.9248" skinid="ht_node" tilt="0" title="" description="" id="Point03" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node21">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="4000" leveltileurl="tiles/node21/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="4000" levelbias="1.000" overlap="1">
+      <level preload="0" width="4000" predecode="0" height="4000"/>
+      <level preload="0" width="2000" predecode="0" height="2000"/>
+      <level preload="1" width="1000" predecode="0" height="1000"/>
+      <level preload="1" width="500" predecode="1" height="500"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="113.503">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node21" tags="Babinparkpano" heading="113.503" info="" copyright="copyright by JP image studio" altitude="10.43" comment="" latitude="23.97507389" title="" description="" datetime="2025/4/22 10:45" source="" longitude="121.61687507" author=""/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="115.176" url="{node19}" distance="54.9248" skinid="ht_node" tilt="0" title="" description="" id="Point01" target="$fwd"/>
+      <hotspot pan="252.493" url="{node22}" distance="20.5093" skinid="ht_node" tilt="0" title="" description="" id="Point02" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node22">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="4000" leveltileurl="tiles/node22/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="4000" levelbias="1.000" overlap="1">
+      <level preload="0" width="4000" predecode="0" height="4000"/>
+      <level preload="0" width="2000" predecode="0" height="2000"/>
+      <level preload="1" width="1000" predecode="0" height="1000"/>
+      <level preload="1" width="500" predecode="1" height="500"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node22" tags="Pano|iphone16pro|Babinparkpano" heading="0" info="" copyright="copyright by JP image studio" comment="" latitude="23.97493471" title="" description="" datetime="2025/4/16 9:42" source="" longitude="121.61674261" author=""/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="-41.0104" url="{node21}" distance="20.5093" skinid="ht_node" tilt="0" title="" description="" id="Point01" target="$fwd"/>
+      <hotspot pan="139.639" url="{node23}" distance="56.5982" skinid="ht_node" tilt="0" title="" description="" id="Point02" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node23">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="4000" leveltileurl="tiles/node23/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="4000" levelbias="1.000" overlap="1">
+      <level preload="0" width="4000" predecode="0" height="4000"/>
+      <level preload="0" width="2000" predecode="0" height="2000"/>
+      <level preload="1" width="1000" predecode="0" height="1000"/>
+      <level preload="1" width="500" predecode="1" height="500"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-136.38">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node23" tags="Pano|iphone16pro|Babinparkpano" heading="-136.38" info="" copyright="copyright by JP image studio" comment="" latitude="23.97454686" title="" description="" datetime="2025/4/16 10:21" source="" longitude="121.61638186" author=""/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="-176.74" url="{node22}" distance="56.5982" skinid="ht_node" tilt="0" title="" description="" id="Point01" target="$fwd"/>
+      <hotspot pan="15.9978" url="{node24}" distance="13.2251" skinid="ht_node" tilt="0" title="" description="" id="Point02" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node24">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="4000" leveltileurl="tiles/node24/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="4000" levelbias="1.000" overlap="1">
+      <level preload="0" width="4000" predecode="0" height="4000"/>
+      <level preload="0" width="2000" predecode="0" height="2000"/>
+      <level preload="1" width="1000" predecode="0" height="1000"/>
+      <level preload="1" width="500" predecode="1" height="500"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="150.506">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node24" tags="Pano|iphone16pro|Babinparkpano" heading="150.506" info="" copyright="copyright by JP image studio" comment="" latitude="23.97444148" title="" description="" datetime="2025/4/17 10:19" source="" longitude="121.61632151" author=""/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="122.884" url="{node23}" distance="13.2251" skinid="ht_node" tilt="0" title="" description="" id="Point01" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node5">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="3849" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="3849" levelbias="1.000" overlap="1">
+      <level preload="0" width="3849" predecode="0" height="3849"/>
+      <level preload="0" width="1924" predecode="0" height="1924"/>
+      <level preload="1" width="962" predecode="0" height="962"/>
+      <level preload="1" width="481" predecode="1" height="481"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="134.899">
+      <start tilt="0" fov="130" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node5" tags="5D3|Babinparkpano|Pano" heading="134.899" info="" copyright="Copyright by James Lee." comment="" latitude="23.97593279" title="北濱海堤步道北端出口" description="北濱海堤步道" datetime="2021/12/3 9:03" source="" longitude="121.61711142" author="James Lee                      j62080@ms12.hinet.net"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="89.8991" url="{node1}" distance="111.184" skinid="ht_node" tilt="0" title="北濱海堤步道" description="" id="Point02" target="$fwd"/>
+      <hotspot pan="282.652" url="{node19}" distance="48.0093" skinid="ht_node" tilt="0" title="" description="" id="Point01" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node1">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="3854" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="3854" levelbias="1.000" overlap="1">
+      <level preload="0" width="3854" predecode="0" height="3854"/>
+      <level preload="0" width="1927" predecode="0" height="1927"/>
+      <level preload="1" width="963" predecode="0" height="963"/>
+      <level preload="1" width="481" predecode="1" height="481"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-62.4982">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node1" tags="5D3|Babinparkpano|Pano" heading="-62.4982" info="" copyright="Copyright by James Lee." comment="" latitude="23.97663983" title="北濱海堤步道" description="北濱海堤步道" datetime="2021/11/21 15:45" source="" longitude="121.61788523" author="James Lee                      j62080@ms12.hinet.net"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="72.5016" url="{node5}" distance="111.184" skinid="ht_node" tilt="0" title="北濱海堤步道北端出口" description="" id="Point01" target="$fwd"/>
+      <hotspot pan="-69.387" url="{node10}" distance="73.8383" skinid="ht_node" tilt="0" title="3D地景公園" description="" id="Point02" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node8">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="5051" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="5051" levelbias="1.000" overlap="1">
+      <level preload="0" width="5051" predecode="0" height="5051"/>
+      <level preload="0" width="2525" predecode="0" height="2525"/>
+      <level preload="0" width="1262" predecode="0" height="1262"/>
+      <level preload="1" width="631" predecode="0" height="631"/>
+      <level preload="1" width="315" predecode="1" height="315"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="165.188">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node8" tags="5D3|Babinparkpano|Pano" heading="165.188" info="" copyright="Copyright by James Lee." comment="" latitude="23.97774879" title="沙灘排球場" description="北濱公園" datetime="2021/12/3 9:20" source="" longitude="121.61803811" author="James Lee                      j62080@ms12.hinet.net"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="337.584" url="{node10}" distance="50.4492" skinid="ht_node" tilt="0" title="3D地景公園" description="" id="Point01" target="$fwd"/>
+      <hotspot pan="74.8496" url="{node11}" distance="45.9196" skinid="ht_node" tilt="0" title="3D鯊魚地景" description="" id="Point03" target="$fwd"/>
+      <hotspot pan="155.132" url="{node12}" distance="28.0924" skinid="ht_node" tilt="0" title="大草坪" description="" id="Point02" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node10">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="5061" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="5061" levelbias="1.000" overlap="1">
+      <level preload="0" width="5061" predecode="0" height="5061"/>
+      <level preload="0" width="2530" predecode="0" height="2530"/>
+      <level preload="0" width="1265" predecode="0" height="1265"/>
+      <level preload="1" width="632" predecode="0" height="632"/>
+      <level preload="1" width="316" predecode="1" height="316"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-37.0439">
+      <start tilt="0" fov="130" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node10" tags="5D3|Babinparkpano|Pano" heading="-37.0439" info="" copyright="" comment="" latitude="23.97729908" title="3D地景公園" description="北濱公園" datetime="2021/11/22 17:56" source="" longitude="121.61797240" author=""/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="-44.6483" url="{node8}" distance="50.4492" skinid="ht_node" tilt="0" title="沙灘排球場" description="" id="Point02" target="$fwd"/>
+      <hotspot pan="136.067" url="{node1}" distance="73.8383" skinid="ht_node" tilt="0" title="北濱海堤步道" description="" id="Point01" target="$fwd"/>
+      <hotspot pan="-83.6452" url="{node11}" distance="72.3859" skinid="ht_node" tilt="0" title="3D鯊魚地景" description="" id="Point04" target="$fwd"/>
+      <hotspot pan="40.7322" url="{node15}" distance="63.7138" skinid="ht_node" tilt="0" title="" description="" id="Point03" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node11">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="3855" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="3855" levelbias="1.000" overlap="1">
+      <level preload="0" width="3855" predecode="0" height="3855"/>
+      <level preload="0" width="1927" predecode="0" height="1927"/>
+      <level preload="1" width="963" predecode="0" height="963"/>
+      <level preload="1" width="481" predecode="1" height="481"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-99.6235">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node11" tags="5D3|Babinparkpano|Pano" heading="-99.6235" info="" copyright="Copyright by James Lee." comment="" latitude="23.97774635" title="3D鯊魚地景" description="北濱公園" datetime="2021/11/21 16:01" source="" longitude="121.61849007" author="James Lee                      j62080@ms12.hinet.net"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="-9.96213" url="{node8}" distance="45.9196" skinid="ht_node" tilt="0" title="沙灘排球場" description="" id="Point01" target="$fwd"/>
+      <hotspot pan="33.775" url="{node10}" distance="72.3859" skinid="ht_node" tilt="0" title="3D地景公園" description="" id="Point02" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node12">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="3841" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="3841" levelbias="1.000" overlap="1">
+      <level preload="0" width="3841" predecode="0" height="3841"/>
+      <level preload="0" width="1920" predecode="0" height="1920"/>
+      <level preload="1" width="960" predecode="0" height="960"/>
+      <level preload="1" width="480" predecode="1" height="480"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-142.022">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node12" tags="5D3|Babinparkpano|Pano" heading="-142.022" info="" copyright="Copyright by James Lee." comment="" latitude="23.97799755" title="大草坪" description="北濱公園" datetime="2021/11/21 16:06" source="" longitude="121.61808639" author="James Lee                      j62080@ms12.hinet.net"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="-114.65" url="{node7}" distance="108.17" skinid="ht_node" tilt="0" title="公園北端出口" description="" id="Point02" target="$fwd"/>
+      <hotspot pan="27.9221" url="{node8}" distance="28.0924" skinid="ht_node" tilt="0" title="沙灘排球場" description="" id="Point01" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node7">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="3850" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="3850" levelbias="1.000" overlap="1">
+      <level preload="0" width="3850" predecode="0" height="3850"/>
+      <level preload="0" width="1925" predecode="0" height="1925"/>
+      <level preload="1" width="962" predecode="0" height="962"/>
+      <level preload="1" width="481" predecode="1" height="481"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-46.9929">
+      <start tilt="0" fov="130" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node7" tags="5D3|Babinparkpano|Pano" heading="-46.9929" info="" copyright="Copyright by James Lee." comment="" latitude="23.97886143" title="公園北端出口" description="北濱公園" datetime="2021/12/3 9:43" source="" longitude="121.61759689" author="James Lee                      j62080@ms12.hinet.net"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="-199.621" url="{node12}" distance="108.17" skinid="ht_node" tilt="0" title="大草坪" description="" id="Point01" target="$fwd"/>
+      <hotspot pan="113.631" url="{node13}" distance="154.834" skinid="ht_node" tilt="0" title="" description="" id="Point02" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node13">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="3676" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="3676" levelbias="1.000" overlap="1">
+      <level preload="0" width="3676" predecode="0" height="3676"/>
+      <level preload="0" width="1838" predecode="0" height="1838"/>
+      <level preload="1" width="919" predecode="0" height="919"/>
+      <level preload="1" width="459" predecode="1" height="459"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="111.99">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node13" tags="Pano|canonR6|PTGuioutput" heading="111.99" info="" copyright="jp-image.space" comment="" latitude="23.97754784" title="" description="" datetime="2025/3/10 11:04" source="" longitude="121.61709130" author="James Lee"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="92.6146" url="{node7}" distance="154.834" skinid="ht_node" tilt="0" title="公園北端出口" description="" id="Point01" target="$fwd"/>
+      <hotspot pan="-358.61" url="{node14}" distance="18.0427" skinid="ht_node" tilt="-0.56" title="" description="" id="Point02" target=""/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node14">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="3671" leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="3671" levelbias="1.000" overlap="1">
+      <level preload="0" width="3671" predecode="0" height="3671"/>
+      <level preload="0" width="1835" predecode="0" height="1835"/>
+      <level preload="1" width="917" predecode="0" height="917"/>
+      <level preload="1" width="458" predecode="1" height="458"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="56.8975">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node14" tags="Pano|canonR6|PTGuioutput" heading="56.8975" info="" copyright="jp-image.space" comment="" latitude="23.97747921" title="" description="" datetime="2025/3/10 11:12" source="" longitude="121.61725222" author="James Lee"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="-6.8702" url="{node16}" distance="20.963" skinid="ht_node" tilt="0" title="" description="" id="Point02" target="$fwd"/>
+      <hotspot pan="-110.929" url="{node17}" distance="21.3252" skinid="ht_node" tilt="0" title="" description="" id="Point01" target="$fwd"/>
+      <hotspot pan="-64.0624" url="{node15}" distance="12.7117" skinid="ht_node" tilt="0" title="" description="" id="Point03" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node15">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="3667" leveltileurl="tiles/node15/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="3667" levelbias="1.000" overlap="1">
+      <level preload="0" width="3667" predecode="0" height="3667"/>
+      <level preload="0" width="1833" predecode="0" height="1833"/>
+      <level preload="1" width="916" predecode="0" height="916"/>
+      <level preload="1" width="458" predecode="1" height="458"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-7.34799">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node15" tags="Pano|canonR6|PTGuioutput" heading="-7.34799" info="" copyright="jp-image.space" comment="" latitude="23.97742040" title="" description="" datetime="2025/3/10 11:08" source="" longitude="121.61735951" author="James Lee"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="51.692" url="{node14}" distance="12.7117" skinid="ht_node" tilt="0" title="" description="" id="Point01" target="$fwd"/>
+      <hotspot pan="-109.572" url="{node10}" distance="63.7138" skinid="ht_node" tilt="0" title="3D地景公園" description="" id="Point03" target="$fwd"/>
+      <hotspot pan="148.538" url="{node17}" distance="15.6742" skinid="ht_node" tilt="0" title="" description="" id="Point02" target="$fwd"/>
+      <hotspot pan="-33.9153" url="{node16}" distance="17.6712" skinid="ht_node" tilt="0" title="" description="" id="Point04" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node16">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="3670" leveltileurl="tiles/node16/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="3670" levelbias="1.000" overlap="1">
+      <level preload="0" width="3670" predecode="0" height="3670"/>
+      <level preload="0" width="1835" predecode="0" height="1835"/>
+      <level preload="1" width="917" predecode="0" height="917"/>
+      <level preload="1" width="458" predecode="1" height="458"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-103.346">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node16" tags="Pano|canonR6|PTGuioutput" heading="-103.346" info="" copyright="jp-image.space" comment="" latitude="23.97756254" title="" description="" datetime="2025/3/10 11:15" source="" longitude="121.61743730" author="James Lee"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="12.8862" url="{node14}" distance="20.963" skinid="ht_node" tilt="0" title="" description="" id="Point01" target="$fwd"/>
+      <hotspot pan="50.0866" url="{node15}" distance="17.6712" skinid="ht_node" tilt="0" title="" description="" id="Point02" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node17">
+    <input levelbiashidpi="1.000" leveltilesize="510" levelingpitch="0" height="3668" leveltileurl="tiles/node17/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="3668" levelbias="1.000" overlap="1">
+      <level preload="0" width="3668" predecode="0" height="3668"/>
+      <level preload="0" width="1834" predecode="0" height="1834"/>
+      <level preload="1" width="917" predecode="0" height="917"/>
+      <level preload="1" width="458" predecode="1" height="458"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-29.987">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovstereographic="330" tilt="90" fovfisheye="360" fov="140" scaletofit="1" pan="360"/>
+    </view>
+    <userdata customnodeid="" nodeid="node17" tags="Pano|canonR6|PTGuioutput" heading="-29.987" info="" copyright="jp-image.space" comment="" latitude="23.97729174" title="" description="" datetime="2025/3/10 11:21" source="" longitude="121.61729648" author="James Lee"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" borderradius="1" border="1" borderalpha="1" height="20" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff" backgroundalpha="1" background="1" wordwrap="1" bordercolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot pan="-17.8138" url="{node14}" distance="21.3252" skinid="ht_node" tilt="0" title="" description="" id="Point01" target="$fwd"/>
+      <hotspot pan="-54.1013" url="{node15}" distance="15.6742" skinid="ht_node" tilt="0" title="" description="" id="Point02" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" delay="none" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" blendcolor="0x000000" zoomfov="40" zoomoutpause="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control dblclickfullscreen="0" lockedkeyboardzoom="0" simulatemass="1" hideabout="0" lockedkeyboard="0" contextvr="1" sensitivity="8" invertwheel="0" contextfullscreen="1" invertcontrol="1" contextprojections="0" speedwheel="1" rubberband="0" lockedmouse="0" lockedwheel="0" zoomcentercursor="1"/>
+  </panorama>
+  <masternode>
+    <userdata copyright="" comment="" title="北濱海堤" description="北濱海堤步道" tags="" author=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+  <map googlecustomstylecode="" mapprovider="openstreetmap" index="0" mapstyle="streets" mapmaxzoom="18" type="web" title="" id="Map01" mapurltemplate="http://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"/>
+</tour>
