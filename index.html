@@ -7,7 +7,13 @@
 		<meta name="apple-mobile-web-app-capable" content="yes" />
 		<meta name="apple-mobile-web-app-status-bar-style" content="black" />
 		<meta property="og:title" content="&#21271;&#28657;&#28023;&#22564;">
-		<meta property="og:description" content="&#21271;&#28657;&#28023;&#22564;&#27493;&#36947;">
+		<meta property="og:description" content="&#21271;&#28657;&#28023;&#22564;&#27493;&#36947; - &#36969;&#21512;&#25152;&#26377;&#20154;&#20358;&#35370;&#30340;&#26223;&#40670;&#12290;
+	
+&#24448;&#21335;&#25509;&#22826;&#24179;&#27915;&#20844;&#22290;&#65292;&#24448;&#21271;&#36208;&#25509;&#32654;&#23833;&#21934;&#36554;&#27493;&#36947;
+&#19979;&#21320;&#36942;&#24460;&#65292;&#30070;&#38525;&#20809;&#34987;&#23665;&#37002;&#30340;&#38642;&#23652;&#38459;&#25803;&#24460;&#65292;&#36889;&#35041;&#24456;&#36969;&#21512;&#22312;&#27493;&#36947;&#19978;&#28459;&#27493;&#20139;&#21463;&#24464;&#24464;&#30340;&#28023;&#39080;&#12290;
+&#20063;&#21487;&#20197;&#24448;&#19979;&#36208;&#21040;&#27801;&#28760;&#19978;&#65292;&#30475;&#30475;&#29992;&#28418;&#27969;&#26408;&#25645;&#24314;&#30340;&#35037;&#32622;&#34269;&#34899;&#65292;&#25110;&#26159;&#23601;&#22352;&#22312;&#28023;&#28760;&#19978;&#20139;&#21463;&#20154;&#29983;&#12290;
+
+">
 		<meta name="mobile-web-app-capable" content="yes" />
 		<meta property="og:image" content="preview.jpg">
 		<style type="text/css" title="Default">
@@ -36,12 +42,14 @@
 	</head>
 	<body>
 <!-- - - - - - - 8<- - - - - - cut here - - - - - 8<- - - - - - - -->
-		<script type="text/javascript" src="pano2vr_player.js?ts=88397982">
+		<script type="text/javascript" src="pano2vr_player.js?ts=98448034">
 		</script>
-		<script type="text/javascript" src="skin.js?ts=88397982">
+		<script type="text/javascript" src="skin.js?ts=98448034">
 		</script>
 		<link rel="stylesheet" href="3rdparty/leaflet/leaflet.css"/>
 		<script src="https://www.youtube.com/iframe_api"></script>
+		<script src="https://player.vimeo.com/api/player.js"></script>
+		<script src="3rdparty/lottie/lottie.min.js"></script>
 		<script src="3rdparty/leaflet/leaflet.js"></script>
 		<div id="container" style="width:100%;height:100%;overflow:hidden;">
 		<br>Loading...<br><br>
@@ -92,12 +100,12 @@
 			pano=new pano2vrPlayer("container");
 			pano.startNode = startNode;
 			pano.startView = startView;
-			pano.setQueryParameter("ts=88397982")
+			pano.setQueryParameter("ts=98448034")
 			// add the skin object
 			skin=new pano2vrSkin(pano);
 			// load the configuration
 			window.addEventListener("load", function() {
-				pano.readConfigUrlAsync("pano.xml?ts=88397982");
+				pano.readConfigUrlAsync("pano.xml?ts=98448034");
 			});
 			if (window.navigator.userAgent.match(/Safari/i)) {
 				// fix for white borders, rotation on iPhone

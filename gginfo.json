@@ -4,6 +4,8 @@
 	"external": {
 		"js": [
 			"https://www.youtube.com/iframe_api",
+			"https://player.vimeo.com/api/player.js",
+			"3rdparty/lottie/lottie.min.js",
 			"3rdparty/leaflet/leaflet.js"
 		],
 		"css": [
@@ -17,7 +19,7 @@
 	"player": {
 		"js": "pano2vr_player.js"
 	},
-	"creationdate": "2026-03-26T01:26:37.982Z",
+	"creationdate": "2026-03-26T04:14:08.034Z",
 	"configuration": "pano.xml",
 	"preview": {
 		"img": "preview.jpg",
